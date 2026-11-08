@@ -3,8 +3,8 @@
 ##
 
 - 🔭 Desenvolvo projetos fullstack
-- 📖 Atualmente estudando NextJS 15 | I.A | React Native
-- 📝 Criando web apps e APIs
+- 📖 Atualmente estudando Engenharia de Software
+- 📝 Criando web apps, APIs e desenvolvendo minha assistente virtual com IA
 
 ##
 
