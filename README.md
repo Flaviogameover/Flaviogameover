@@ -34,7 +34,6 @@ Por aqui você vai encontrar meus projetos, estudos e algumas ideias que resolvi
       <img src="https://skillicons.dev/icons?i=react,ts" height="48" alt="React Native e TypeScript" />
       <img src="https://cdn.simpleicons.org/expo/808080" height="44" alt="Expo" />
       <br>
-      <sub>React Native · TypeScript · Expo</sub>
     </td>
     <td width="50%" valign="top">
       <strong>Banco de dados</strong>
